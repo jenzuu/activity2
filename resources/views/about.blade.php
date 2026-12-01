@@ -19,7 +19,7 @@
     <a href="{{ route('about') }}">about</a>
     <a href="{{ route('login') }}">login</a>
         <h1>about US</h1>
-        <p> AKO SI ANTHONY ORIAS</p>
+        <p> AKO SI ANTHONY ORIAS.</p>
 
 </body>
 </html>
